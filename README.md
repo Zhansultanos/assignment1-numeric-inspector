@@ -63,3 +63,17 @@ SASM Verification
 
 
 
+
+
+E) Instruction to assemble and run
+1) Open settings in SASM and choose NASM and x64
+2) Open numeric_inspector.asm and choose build and run.
+3) Click the line number beside xor eax, eax and set a breakpoint then start debugging F5 if it pauses at start of main press F5 again
+4) while paused write these in GDB command
+   info registers rax rcx rdx
+   x/6gd &addition_result
+   x/6gx &byte_copy
+
+F) Reflection 
+
+It was a great frustration to complete this assignent. Even simple arithmetic operation required much more effort than it would in other languages. Main factors were complete unfamiliriality with assembler and unintuitive terminology like movzr or RAX and very different structures from other programming languages. Hopefully it being low level programming language will help me understand better how high level ones operate behind the scenes
