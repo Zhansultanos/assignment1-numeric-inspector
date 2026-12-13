@@ -18,7 +18,7 @@ qword_copy resq 1
 first_copy resq 1 
 second_copy resq 1
 addition_result  resq 1
-subtraction_result  resq 1d
+subtraction_result  resq 1
 multiplication_result resq 1
 quotient resq 1
 remainder resq 1
