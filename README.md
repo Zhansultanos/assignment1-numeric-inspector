@@ -7,31 +7,34 @@ I used SASM in windows 11 in x64 mode. I used three sections, .data and .bss and
 .data contains seven initialized integers
 .bss has six copies and six arithmetic results and all are reserved with resq 1 
 .text has main 
+main has various operations like copying values into its copies and showing how does each arithmetic operation work. 
 C) Data representation
 1) How do binary, decimal and hexadecial differ?
 A: Binary uses zeros and ones, decimal uses 0-9 and hexadecimal uses A-F that are 10 to 15 and digits which represent 4 bits
 2) How is decimal 42 written in binary and hexadecimal
 A: 32 + 8 + 2, in binary its 0010 1010 and in hex its 0x2A
 3) How large are the declared values?
-A: byte_value is db(declare byte) and is 1 byte or 8 bits.
-word_value is dw(declare word) and is 2 bytes and 16 bits
-dword is dd(declare double) and is 4 bytes or 32 bits
-qword is dq(declare quad) and is 8 bytes and 64 bits
+A: byte_value is db(define byte) and is 1 byte or 8 bits.
+word_value is dw(define word) and is 2 bytes and 16 bits
+dword is dd(define double) and is 4 bytes or 32 bits
+qword is dq(define quad) and is 8 bytes and 64 bits
 first and second and signed numbers are all quadwords and has same size as qword
-4) How do signed and unsigned integers differ?
+first_number occupies 8 bytes and value can change during execution
+MULTIPLIER equ 3 here MULTIPLIER is constant and NASM doesnt allocate memory for it
+5) How do signed and unsigned integers differ?
 A: Unsigned is zero and positive numbers while signed can represent negative values
-5) How does two's complement represent a negative integer
+6) How does two's complement represent a negative integer
 A: In order to show a negative number you invert ones and zeros and add one for example 01010 is 10101 and add one is 10110 which is -10
-6) Why does x86-64  use little endian byte order
-A: It makes accessing least significant byte much more convinient. For example, 0x1122334455667788 is stored in memory as 88 77 66 55 44 33 22 11 and you can access 88 insntalty
-7) How does a register differ from a memory location?
+7) Why does x86-64  use little endian byte order
+A: It makes accessing least significant byte much more convinient. For example, 0x1122334455667788 is stored in memory as 88 77 66 55 44 33 22 11 and you can access 88 insntalty because its occupies lowest address.
+8) How does a register differ from a memory location?
 A: A register is a small storage location inside the CPU. A memory location has an address. For example, mov rax, [first_number] copies 125 from memory into RAX. Later changes to RAX leave the original value in memory unchanged.
-8)  What happens when MOVZX loads a value into a 64-bit register?
-A: movzx rax, byte [byte_value] reads one byte and fills the remaining 56 bits with zeros. RAX becomes 0x000000000000002A no matter what it previosuly
-9) How do MOV and MOVZX differ?
+9)  What happens when MOVZX loads a value into a 64-bit register?
+A: movzx rax, byte [byte_value] reads one byte and fills the remaining 56 bits with zeros. RAX becomes 0x000000000000002A no matter what it previosuly contained.
+10) How do MOV and MOVZX differ?
 A: mov copies a value while movzx reads a smaller byte or word and fills the rest with zeroes.
-10) What do the instruction pointer and general-purpose registers do?
-A: General purpose registers such as RAX or RCX temporarily store numbers and addresses and calculation results while intstruction pointer which tells CPU which instruction to execute and in which order.
+11) What do the instruction pointer and general-purpose registers do?
+A: General purpose registers such as RAX or RCX temporarily store numbers and addresses and calculation results while intstruction pointer which tells CPU which instruction to execute and in which order. RIP stores address of the next instruction
 
 D) Implementation and results
 I saved each loaded value in its own eight-byte slot before reusing its register. The first four copies show how the same destination width can hold inputs of different sizes. The final two copies hold the operands used for arithmetic.
