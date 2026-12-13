@@ -2,6 +2,8 @@
 
 A) Project overview
 its a x86-64 NASM program that showcases how CPU reads integers of various sizes and copies them through registers afterward it stores results in memory. 
+
+
 B) Environemnt and program structure
 I used SASM in windows 11 in x64 mode. I used three sections, .data and .bss and .text
 .data contains seven initialized integers
@@ -9,6 +11,8 @@ I used SASM in windows 11 in x64 mode. I used three sections, .data and .bss and
 .text has main 
 global main makes main accesible to linker
 main has various operations like copying values into its copies and showing how does each arithmetic operation work. 
+
+
 C) Data representation
 1) How do binary, decimal and hexadecial differ?
 A: Binary uses zeros and ones, decimal uses 0-9 and hexadecimal uses A-F that are 10 to 15 and digits which represent 4 bits
