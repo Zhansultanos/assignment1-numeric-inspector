@@ -6,10 +6,15 @@ its a x86-64 NASM program that showcases how CPU reads integers of various sizes
 
 B) Environemnt and program structure
 I used SASM in windows 11 in x64 mode. I used three sections, .data and .bss and .text
+
 .data contains seven initialized integers
+
 .bss has six copies and six arithmetic results and all are reserved with resq 1 
+
 .text has main 
+
 global main makes main accesible to linker
+
 main has various operations like copying values into its copies and showing how does each arithmetic operation work. 
 
 
