@@ -7,6 +7,7 @@ I used SASM in windows 11 in x64 mode. I used three sections, .data and .bss and
 .data contains seven initialized integers
 .bss has six copies and six arithmetic results and all are reserved with resq 1 
 .text has main 
+global main makes main accesible to linker
 main has various operations like copying values into its copies and showing how does each arithmetic operation work. 
 C) Data representation
 1) How do binary, decimal and hexadecial differ?
