@@ -54,3 +54,11 @@ ADD, SUB and the two-operand form of IMUL overwrite the first operand. I saved e
 | 125 ÷ 8     | `DIV`       | `quotient`              | 15       | 15     |
 | 125 mod 8   | `DIV`       | `remainder`             | 5        | 5      |
 | −37 + 8     | `ADD`       | `signed_result`         | −29      | −29    |
+| Calculation | Instruction | Stored in | Expected | Actual |
+| --- | --- | --- | ---: | ---: |
+| 125 + 8 | `ADD` | `addition_result` | 133 | 133 |
+| 125 − 8 | `SUB` | `subtraction_result` | 117 | 117 |
+| 125 × 8 | `IMUL` | `multiplication_result` | 1000 | 1000 |
+| 125 ÷ 8 | `DIV` | `quotient` | 15 | 15 |
+| 125 mod 8 | `DIV` | `remainder` | 5 | 5 |
+| −37 + 8 | `ADD` | `signed_result` | −29 | −29 |
