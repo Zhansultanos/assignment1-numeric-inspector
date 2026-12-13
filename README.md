@@ -61,9 +61,5 @@ SASM Verification
 <img width="605" height="172" alt="image" src="https://github.com/user-attachments/assets/3540478d-d9ab-48f7-9586-5b5009473a9a" />
 <img width="1291" height="213" alt="image" src="https://github.com/user-attachments/assets/8642213c-a3fe-4eb2-bda7-aba03fb5cf94" />
 
-<img width="772" height="678" alt="image" src="https://github.com/user-attachments/assets/f5bb198e-52d2-4b7f-ada4-abc5b0fa1d7d" />
-
-<img width="722" height="621" alt="image" src="https://github.com/user-attachments/assets/580e2808-7aaf-4c19-ba4d-b6a399ed1fae" />
-<img width="592" height="682" alt="image" src="https://github.com/user-attachments/assets/90435de9-0f0e-4e86-9d41-ccb103ab1c04" />
 
 
